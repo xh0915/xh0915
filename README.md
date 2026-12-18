@@ -40,9 +40,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://testingcf.jsdelivr.net/gh/xh0915/xh0915@output/contribution-snake-dark.77.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://testingcf.jsdelivr.net/gh/xh0915/xh0915@output/contribution-snake-light.77.svg" />
-    <img src="https://testingcf.jsdelivr.net/gh/xh0915/xh0915@output/contribution-snake-dark.77.svg" alt="contribution snake" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://testingcf.jsdelivr.net/gh/xh0915/xh0915@output/contribution-snake-dark.78.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://testingcf.jsdelivr.net/gh/xh0915/xh0915@output/contribution-snake-light.78.svg" />
+    <img src="https://testingcf.jsdelivr.net/gh/xh0915/xh0915@output/contribution-snake-dark.78.svg" alt="contribution snake" width="100%" />
   </picture>
 </p>
 
